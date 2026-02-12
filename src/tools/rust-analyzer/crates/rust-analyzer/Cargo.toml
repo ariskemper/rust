@@ -33,10 +33,10 @@ serde_json = { workspace = true, features = ["preserve_order"] }
 serde.workspace = true
 rayon = "1.6.1"
 num_cpus = "1.15.0"
-mimalloc = { version = "0.1.30", default-features = false, optional = true }
+mimalloc = { version = "0.1.39", default-features = false, optional = true }
 lsp-server.workspace = true
 tracing = "0.1.35"
-tracing-subscriber = { version = "0.3.16", default-features = false, features = [
+tracing-subscriber = { version = "0.3.20", default-features = false, features = [
     "registry",
     "fmt",
     "tracing-log",
@@ -49,7 +49,7 @@ always-assert = "0.1.2"
 
 # These 3 deps are not used by r-a directly, but we list them here to lock in their versions
 # in our transitive deps to prevent them from pulling in windows-sys 0.45.0
-mio = "=0.8.5"
+mio = "=0.8.11"
 filetime = "=0.2.19"
 parking_lot_core = "=0.9.6"
 
